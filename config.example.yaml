@@ -1,0 +1,15 @@
+log_sources:
+  - path: "/var/log/syslog"
+    type: "syslog"
+  - path: "/var/log/auth.log"
+    type: "auth"
+
+webroots:
+  - path: "/opt/ManageEngine/ServiceDesk/webapps"
+    product: "ServiceDesk Plus"
+  - path: "/ManageEngine/DesktopCentral_Server/webapps"
+    product: "DesktopCentral"
+
+thresholds:
+  suspicious_extensions: [".jsp", ".jspx", ".war", ".sh", ".py"]
+  known_malicious_users: ["zyfuser", "debug"]
